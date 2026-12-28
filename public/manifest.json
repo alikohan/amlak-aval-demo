@@ -1,0 +1,11 @@
+{
+  "name": "املاک اول شیراز",
+  "short_name": "املاک اول",
+  "description": "وب‌اپلیکیشن املاک اول شیراز — جستجوی هوشمند ملک، پنل مشاوران، CRM و باشگاه مشتریان VIP",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#112847",
+  "dir": "rtl",
+  "lang": "fa"
+}
